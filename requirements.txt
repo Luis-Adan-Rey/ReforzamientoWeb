@@ -3,3 +3,4 @@ psycopg[binary]==3.3.9
 gunicorn
 whitenoise
 dj-database-url
+python-dotenv==1.2.4
